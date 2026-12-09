@@ -493,7 +493,7 @@
           "lib/netstandard1.6/System.Linq.dll": {}
         }
       },
-      "System.Net.Http/4.1.0": {
+      "System.Net.Http/4.1.4": {
         "type": "package",
         "dependencies": {
           "Microsoft.NETCore.Platforms": "1.0.1",
@@ -590,7 +590,7 @@
           "System.Diagnostics.Tracing": "4.1.0",
           "System.Globalization": "4.0.11",
           "System.IO": "4.1.0",
-          "System.Net.Http": "4.1.0",
+          "System.Net.Http": "4.1.4",
           "System.Net.Primitives": "4.0.11",
           "System.Net.WebHeaderCollection": "4.0.1",
           "System.Resources.ResourceManager": "4.0.1",
@@ -1794,7 +1794,7 @@
           "lib/netstandard1.6/System.Linq.dll": {}
         }
       },
-      "System.Net.Http/4.1.0": {
+      "System.Net.Http/4.1.4": {
         "type": "package",
         "dependencies": {
           "Microsoft.NETCore.Platforms": "1.0.1",
@@ -1891,7 +1891,7 @@
           "System.Diagnostics.Tracing": "4.1.0",
           "System.Globalization": "4.0.11",
           "System.IO": "4.1.0",
-          "System.Net.Http": "4.1.0",
+          "System.Net.Http": "4.1.4",
           "System.Net.Primitives": "4.0.11",
           "System.Net.WebHeaderCollection": "4.0.1",
           "System.Resources.ResourceManager": "4.0.1",
@@ -3772,10 +3772,10 @@
         "system.linq.nuspec"
       ]
     },
-    "System.Net.Http/4.1.0": {
+    "System.Net.Http/4.1.4": {
       "sha512": "eZEbKKoy1UdjxtDpyhu3cqe/TJMYVmRp4bHe215AwGHp/I8RidCDSEXDOwBkcpwKSBvKPQLnbLUl4L2jasHdUA==",
       "type": "package",
-      "path": "system.net.http/4.1.0",
+      "path": "system.net.http/4.1.4",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -3850,7 +3850,7 @@
         "runtimes/win/lib/net46/System.Net.Http.dll",
         "runtimes/win/lib/netcore50/System.Net.Http.dll",
         "runtimes/win/lib/netstandard1.3/System.Net.Http.dll",
-        "system.net.http.4.1.0.nupkg.sha512",
+        "system.net.http.4.1.4.nupkg.sha512",
         "system.net.http.nuspec"
       ]
     },

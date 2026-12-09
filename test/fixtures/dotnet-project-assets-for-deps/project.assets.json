@@ -39,7 +39,7 @@
             "lib/netstandard1.3/log4net.dll": {}
           }
         },
-        "Microsoft.NETCore.App/2.2.0": {
+        "Microsoft.NETCore.App/2.2.6": {
           "type": "package",
           "dependencies": {
             "Microsoft.NETCore.DotNetHostPolicy": "2.2.0",
@@ -227,10 +227,10 @@
           "log4net.nuspec"
         ]
       },
-      "Microsoft.NETCore.App/2.2.0": {
+      "Microsoft.NETCore.App/2.2.6": {
         "sha512": "QU8taCyeyePwatrj+h+750lMnsPCq3YPaGmsdtSHXPCjDyjto2KT7QDNVet0oRliX4PjaINpyg0Yzd9DnQ/Wkw==",
         "type": "package",
-        "path": "microsoft.netcore.app/2.2.0",
+        "path": "microsoft.netcore.app/2.2.6",
         "files": [
           ".nupkg.metadata",
           ".signature.p7s",
@@ -240,7 +240,7 @@
           "build/netcoreapp2.2/Microsoft.NETCore.App.PlatformManifest.txt",
           "build/netcoreapp2.2/Microsoft.NETCore.App.props",
           "build/netcoreapp2.2/Microsoft.NETCore.App.targets",
-          "microsoft.netcore.app.2.2.0.nupkg.sha512",
+          "microsoft.netcore.app.2.2.6.nupkg.sha512",
           "microsoft.netcore.app.nuspec",
           "ref/netcoreapp2.2/Microsoft.CSharp.dll",
           "ref/netcoreapp2.2/Microsoft.CSharp.xml",
@@ -3979,7 +3979,7 @@
     },
     "projectFileDependencyGroups": {
       ".NETCoreApp,Version=v2.2": [
-        "Microsoft.NETCore.App >= 2.2.0",
+        "Microsoft.NETCore.App >= 2.2.6",
         "log4net >= 2.0.8"
       ]
     },
@@ -4025,7 +4025,7 @@
             "Microsoft.NETCore.App": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[2.2.0, )",
+              "version": "[2.2.6, )",
               "autoReferenced": true
             },
             "log4net": {

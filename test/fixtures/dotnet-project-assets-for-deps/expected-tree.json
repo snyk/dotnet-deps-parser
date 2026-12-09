@@ -138,7 +138,7 @@
     },
     "Microsoft.NETCore.App": {
       "name": "Microsoft.NETCore.App",
-      "version": "2.2.0",
+      "version": "2.2.6",
       "dependencies": {
         "Microsoft.NETCore.DotNetHostPolicy": {
           "dependencies": {},
