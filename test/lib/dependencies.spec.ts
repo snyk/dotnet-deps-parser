@@ -146,6 +146,29 @@ test('.Net dotnet-simple-project-with-devDeps tree generated as expected', async
   expect(tree).toEqual(expectedTree);
 });
 
+test('.Net packages.config treats developmentDependency="false" as a prod dependency', async () => {
+  const manifestDir = `${__dirname}/../fixtures/dotnet-packages-config-development-dependency`;
+  const withoutDev = await buildDepTreeFromFiles(
+    manifestDir,
+    'packages.config',
+    false,
+  );
+  expect(withoutDev.dependencies['Newtonsoft.Json']).toMatchObject({
+    depType: 'prod',
+    version: '13.0.1',
+  });
+  expect(withoutDev.dependencies['NUnit']).toBeUndefined();
+  expect(withoutDev.hasDevDependencies).toBe(true);
+
+  const withDev = await buildDepTreeFromFiles(
+    manifestDir,
+    'packages.config',
+    true,
+  );
+  expect(withDev.dependencies['Newtonsoft.Json'].depType).toBe('prod');
+  expect(withDev.dependencies['NUnit'].depType).toBe('dev');
+});
+
 test('.Net packages.config with multiple target frameworks tree generated as expected', async () => {
   const includeDev = false;
   const tree = await buildDepTreeFromFiles(
