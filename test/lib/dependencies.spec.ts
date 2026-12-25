@@ -27,6 +27,15 @@ test('.Net Visual Basic project tree generated as expected', async () => {
   );
 });
 
+test('.Net project tree with conditional child <Version> elements extracts a version instead of throwing', async () => {
+  const tree = await buildDepTreeFromFiles(
+    `${__dirname}/../fixtures/dotnet-conditional-version`,
+    'conditional-version.csproj',
+    false,
+  );
+  expect(tree.dependencies['Serilog'].version).toBe('3.1.1');
+});
+
 test('.Net F# project tree generated as expected', async () => {
   const tree = await buildDepTreeFromFiles(
     `${__dirname}/../fixtures/dotnet-fs-simple-project`,
