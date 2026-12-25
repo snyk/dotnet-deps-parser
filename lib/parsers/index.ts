@@ -124,7 +124,7 @@ export async function getDependencyTreeFromPackagesConfig(
 
   for (const dep of packageList) {
     const depName = getAttr(dep, 'id');
-    const isDev = !!getAttr(dep, 'developmentDependency');
+    const isDev = isDevelopmentDependency(dep);
     depTree.hasDevDependencies = depTree.hasDevDependencies || isDev;
     if (isDev && !includeDev) {
       continue;
@@ -244,7 +244,7 @@ function processItemGroupForPackageReference(
       // PackageReference Update is not yet supported
       continue;
     }
-    const isDev = !!getAttr(dep, 'developmentDependency');
+    const isDev = isDevelopmentDependency(dep);
     dependenciesResult.hasDevDependencies =
       dependenciesResult.hasDevDependencies || isDev;
     if (isDev && !includeDev) {
@@ -310,6 +310,14 @@ function extractDependencyVersion(dep, manifestFile, propsMap): string | null {
   const propertyName = variableVersion[1];
   const propertyMap = { ...propsMap, ...getPropertiesMap(manifestFile) };
   return getCaseInsensitive(propertyMap, propertyName) ?? null;
+}
+
+function isDevelopmentDependency(dep): boolean {
+  const value = getAttr(dep, 'developmentDependency');
+  return (
+    value === true ||
+    (typeof value === 'string' && value.trim().toLowerCase() === 'true')
+  );
 }
 
 function getConditionalFrameworks(condition: string) {
