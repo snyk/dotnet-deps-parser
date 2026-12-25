@@ -302,6 +302,10 @@ function extractDependencyVersion(dep, manifestFile, propsMap): string | null {
   if (Array.isArray(version)) {
     version = version[0];
   }
+  // A <Version> with attributes (e.g. Condition) parses to { _: '1.0.0', $: {...} }.
+  if (version && typeof version === 'object') {
+    version = version._;
+  }
   const variableVersion = version && version.match(VARS_MATCHER);
   if (!variableVersion) {
     return version;
