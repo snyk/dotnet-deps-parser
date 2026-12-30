@@ -462,6 +462,18 @@ describe('Target framework tests', () => {
       targetFramework: 'net7.0',
       expected: true,
     },
+    {
+      targetFramework: 'net10.0',
+      expected: true,
+    },
+    {
+      targetFramework: 'net11.0',
+      expected: true,
+    },
+    {
+      targetFramework: 'net11.0-windows10.0.19041.0',
+      expected: true,
+    },
     // .NET Framework < 5
     {
       targetFramework: 'net403',
